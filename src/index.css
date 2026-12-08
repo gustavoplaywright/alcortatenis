@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-chalk: #F7F5F0;
+  --color-chalk-warm: #EFECE3;
+  --color-clay: #C85A32;
+  --color-clay-deep: #A64220;
+  --color-clay-crimson: #C83326;
+  --color-clay-amber: #E07B39;
+  --color-forest: #1B3B2B;
+  --color-forest-soft: #28523D;
+  --color-charcoal: #181715;
+  --color-charcoal-soft: #252320;
+  --color-tennis: #D9E021;
+
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-serif: "Fraunces", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F7F5F0;
+    color: #1B3B2B;
+    font-family: "DM Sans", system-ui, sans-serif;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+}
+
+/* Subtle chalk court baseline texture */
+.court-line-rule {
+  background-image: linear-gradient(to right, rgba(27, 59, 43, 0.14) 1px, transparent 1px);
+  background-size: 24px 1px;
+}
+
+/* Editorial hairlines */
+.hairline-forest {
+  border-color: rgba(27, 59, 43, 0.16);
+}
