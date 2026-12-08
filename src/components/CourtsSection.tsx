@@ -1,6 +1,6 @@
 import { ArrowUpRight, Lightbulb, Repeat, Sun } from 'lucide-react';
 import { useState } from 'react';
-import { buildWhatsAppUrl, CLUB_INFO, COURT_MODALITIES } from '../data/clubData';
+import { buildWhatsAppUrl, CLUB_INFO, COURT_MODALITIES, publicAsset } from '../data/clubData';
 
 type SportChoice = 'Tenis (Polvo de ladrillo)' | 'Pádel';
 type TimeWindow = 'Mañana' | 'Tarde' | 'Nocturno iluminado';
@@ -35,7 +35,7 @@ export function CourtsSection() {
           <div className="lg:col-span-5 flex flex-col sm:flex-row lg:justify-end gap-3">
             <div className="flex items-center gap-3 bg-[#EFECE3] border border-[#1B3B2B]/15 p-3 rounded-sm">
               <img
-                src="/images/cancha-polvo-1.jpg"
+                src={publicAsset('images/cancha-polvo-1.jpg')}
                 alt="Vista de cancha de tenis de polvo de ladrillo en Alcorta Tenis Club"
                 className="w-16 h-16 object-cover rounded-sm shrink-0 border border-[#181715]/20"
               />

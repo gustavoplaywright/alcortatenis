@@ -1,5 +1,11 @@
 import { ArrowUpRight, Coffee, Crosshair, Layers, ShieldCheck, SlidersHorizontal, Wrench } from 'lucide-react';
-import { buildWhatsAppUrl, CLUB_INFO, STRINGING_BRANDS, STRINGING_SPECS } from '../data/clubData';
+import {
+  buildWhatsAppUrl,
+  CLUB_INFO,
+  publicAsset,
+  STRINGING_BRANDS,
+  STRINGING_SPECS,
+} from '../data/clubData';
 
 const SPEC_ICONS = [Crosshair, SlidersHorizontal, ShieldCheck, Layers] as const;
 
@@ -60,7 +66,7 @@ export function ServicesBento() {
                 <div className="sm:col-span-4">
                   <div className="relative aspect-[4/3] sm:aspect-square rounded-sm overflow-hidden border border-[#F7F5F0]/20 bg-[#252320]">
                     <img
-                      src="/images/encordado-siboasi.jpg"
+                      src={publicAsset('images/encordado-siboasi.jpg')}
                       alt="Máquina electrónica Siboasi de encordado profesional en Alcorta Tenis Club"
                       className="w-full h-full object-cover object-[92%_28%]"
                     />

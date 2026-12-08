@@ -1,6 +1,6 @@
 import { ArrowDownRight, MapPin, MessageCircle } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { buildWhatsAppUrl, CLUB_INFO, HERO_VIDEO } from '../data/clubData';
+import { buildWhatsAppUrl, CLUB_INFO, HERO_VIDEO, publicAsset } from '../data/clubData';
 
 function getInitialReducedMotion(): boolean {
   if (typeof window === 'undefined' || !window.matchMedia) return false;
@@ -184,7 +184,7 @@ export function HeroSection() {
             <div className="border border-[#F7F5F0]/25 bg-[#F7F5F0] text-[#181715] rounded-sm overflow-hidden">
               <div className="relative aspect-[4/3.6] overflow-hidden bg-[#C85A32]/20">
                 <img
-                  src="/images/cancha-polvo-1.jpg"
+                  src={publicAsset('images/cancha-polvo-1.jpg')}
                   alt="Jugadores en cancha de tenis de polvo de ladrillo en Alcorta Tenis Club, Castelar"
                   className="w-full h-full object-cover object-center"
                 />

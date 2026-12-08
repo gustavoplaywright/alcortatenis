@@ -13,14 +13,18 @@ export const CLUB_INFO = {
     'https://maps.google.com/maps?q=Pichincha%201082%2C%20Castelar%2C%20Buenos%20Aires&t=&z=16&ie=UTF8&iwloc=&output=embed',
 } as const;
 
+export function publicAsset(path: string): string {
+  return `${import.meta.env.BASE_URL}${path}`;
+}
+
 /**
  * Video en loop para el fondo del Hero.
  * Reemplazar public/videos/alcorta-tenis-loop.mp4 por el clip real del club
  * (idealmente 8-15 segundos, H.264 MP4, sin pista de audio).
  */
 export const HERO_VIDEO = {
-  src: '/videos/alcorta-tenis-loop.mp4',
-  poster: '/images/cancha-polvo-2.jpg',
+  src: publicAsset('videos/alcorta-tenis-loop.mp4'),
+  poster: publicAsset('images/cancha-polvo-2.jpg'),
   posterAlt: 'Partido de tenis sobre polvo de ladrillo en Alcorta Tenis Club, Castelar',
 } as const;
 
